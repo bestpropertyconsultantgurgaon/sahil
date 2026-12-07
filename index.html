@@ -1,0 +1,1310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Best Property Consultant in Gurgaon | Find Your Dream Property</title>
+
+    <meta name="description" content="Looking for the best property in Gurgaon? Explore premium residential and commercial properties with expert real estate consultation. Get the latest property prices and site visit assistance.">
+
+    <meta name="keywords" content="best property in Gurgaon, property consultant in Gurgaon, flats in Gurgaon, luxury apartments Gurgaon, residential property Gurgaon">
+
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.yourdomain.com/">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #101d35;
+            --gold: #c69b54;
+            --light: #f6f5f1;
+            --dark: #172033;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .navbar {
+            background: #fff;
+            padding: 18px 0;
+            box-shadow: 0 3px 20px rgba(0,0,0,.05);
+        }
+
+        .navbar-brand {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .navbar-brand span {
+            color: var(--gold);
+        }
+
+        .nav-link {
+            color: #263248;
+            font-weight: 600;
+            margin: 0 9px;
+            font-size: 14px;
+        }
+
+        .nav-link:hover {
+            color: var(--gold);
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            color: #fff;
+            padding: 13px 25px;
+            border-radius: 3px;
+            font-weight: 700;
+            border: 1px solid var(--gold);
+            transition: .3s;
+        }
+
+        .btn-gold:hover {
+            background: #a77b37;
+            color: white;
+            border-color: #a77b37;
+        }
+
+        .hero {
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background:
+            linear-gradient(90deg, rgba(8,19,39,.94), rgba(8,19,39,.45)),
+            url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85')
+            center/cover no-repeat;
+            color: white;
+        }
+
+        .hero-content {
+            padding: 100px 0;
+        }
+
+        .hero-tag {
+            color: #e7c48c;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(40px, 5vw, 66px);
+            line-height: 1.15;
+            margin: 22px 0;
+        }
+
+        .hero h1 span {
+            color: #e2bb7c;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #e3e5e9;
+            max-width: 580px;
+        }
+
+        .hero-form {
+            background: white;
+            color: var(--dark);
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 15px 50px rgba(0,0,0,.2);
+        }
+
+        .hero-form h3 {
+            font-size: 23px;
+            font-weight: 800;
+            margin-bottom: 7px;
+        }
+
+        .form-control, .form-select {
+            min-height: 49px;
+            border-radius: 3px;
+            border: 1px solid #e1e1e1;
+            font-size: 14px;
+        }
+
+        .section {
+            padding: 90px 0;
+        }
+
+        .section-label {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 700;
+            font-size: 12px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 43px);
+            color: var(--navy);
+            margin: 15px 0;
+        }
+
+        .section-desc {
+            color: #707783;
+            line-height: 1.8;
+        }
+
+        .property-card {
+            border: 1px solid #eee;
+            background: #fff;
+            height: 100%;
+            transition: .3s;
+        }
+
+        .property-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 35px rgba(0,0,0,.10);
+        }
+
+        .property-img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .property-content {
+            padding: 24px;
+        }
+
+        .property-content h3 {
+            color: var(--navy);
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .property-location {
+            font-size: 13px;
+            color: #858b95;
+            margin: 10px 0;
+        }
+
+        .property-price {
+            color: #a67b3c;
+            font-weight: 800;
+            font-size: 19px;
+            margin: 15px 0;
+        }
+
+        .property-info {
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .about-section {
+            background: var(--light);
+        }
+
+        .about-img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+        }
+
+        .feature {
+            padding: 20px;
+            background: white;
+            border-left: 3px solid var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .feature h4 {
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .feature p {
+            margin: 0;
+            font-size: 14px;
+            color: #777;
+        }
+
+        .location-card {
+            background: var(--navy);
+            color: white;
+            padding: 28px;
+            height: 100%;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .location-card h3 {
+            color: #e5c18b;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .location-card p {
+            color: #d1d7e1;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .cta-section {
+            background:
+            linear-gradient(rgba(12,25,47,.92),rgba(12,25,47,.92)),
+            url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=85')
+            center/cover;
+            color: white;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+        }
+
+        .testimonial {
+            padding: 30px;
+            background: white;
+            border: 1px solid #eee;
+            height: 100%;
+        }
+
+        .testimonial p {
+            color: #6d7480;
+            line-height: 1.8;
+        }
+
+        .testimonial h4 {
+            font-size: 16px;
+            color: var(--navy);
+            font-weight: 800;
+        }
+
+        .faq-section {
+            background: var(--light);
+        }
+
+        .accordion-item {
+            border: 0;
+            margin-bottom: 12px;
+        }
+
+        .accordion-button {
+            font-weight: 700;
+            color: var(--navy);
+            padding: 20px;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background: white;
+            color: #a67b3c;
+            box-shadow: none;
+        }
+
+        .accordion-body {
+            color: #737984;
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #0b1528;
+            color: #c3c9d3;
+            padding: 60px 0 20px;
+        }
+
+        footer h4 {
+            color: white;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        footer a {
+            display: block;
+            color: #c3c9d3;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+
+        footer a:hover {
+            color: #e2bb7c;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #293449;
+            padding-top: 20px;
+            margin-top: 40px;
+            font-size: 13px;
+        }
+
+        .whatsapp {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background: #25d366;
+            color: white;
+            width: 55px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 25px;
+            z-index: 999;
+            box-shadow: 0 5px 15px rgba(0,0,0,.2);
+        }
+
+        .whatsapp:hover {
+            color: white;
+            transform: scale(1.08);
+        }
+
+        @media(max-width: 991px) {
+            .hero {
+                min-height: auto;
+            }
+
+            .hero-form {
+                margin-top: 35px;
+            }
+
+            .navbar .btn-gold {
+                margin-top: 12px;
+            }
+        }
+
+        @media(max-width: 576px) {
+            .section {
+                padding: 65px 0;
+            }
+
+            .hero-content {
+                padding: 75px 0;
+            }
+
+            .hero h1 {
+                font-size: 39px;
+            }
+
+            .about-img {
+                height: 300px;
+                margin-bottom: 30px;
+            }
+
+            .cta-section h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I find the best property in Gurgaon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can explore residential and commercial properties based on your budget, preferred location and investment objectives with the help of a real estate consultant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which are the best locations to buy property in Gurgaon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Popular Gurgaon property locations include Golf Course Extension Road, Dwarka Expressway, New Gurgaon, Southern Peripheral Road and Golf Course Road."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I arrange a property site visit in Gurgaon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, you can request a property consultation and arrange a site visit after discussing your requirements with a property consultant."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">
+            GURGAON<span> PROPERTY</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="#properties">Properties</a></li>
+                <li class="nav-item"><a class="nav-link" href="#locations">Locations</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="btn btn-gold ms-lg-3">Get Consultation</a>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-7 hero-content">
+
+                <div class="hero-tag">Your Trusted Real Estate Consultant</div>
+
+                <h1>
+                    Find the <span>Best Property</span> in Gurgaon
+                </h1>
+
+                <p>
+                    Explore premium residential and commercial properties
+                    in Gurgaon with expert real estate guidance.
+                    Discover the right property according to your lifestyle,
+                    budget and investment goals.
+                </p>
+
+                <div class="mt-4">
+                    <a href="#properties" class="btn btn-gold me-2">Explore Properties</a>
+                    <a href="#contact" class="btn btn-outline-light px-4 py-3">Contact Us</a>
+                </div>
+
+            </div>
+
+            <div class="col-lg-5">
+
+                <div class="hero-form">
+
+                    <h3>Find Your Ideal Property</h3>
+                    <p class="text-secondary small mb-4">
+                        Share your requirements and our team will contact you.
+                    </p>
+
+                    <form class="lead-form">
+
+                        <div class="mb-3">
+                            <input type="text" name="name" class="form-control" placeholder="Your Full Name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="tel" name="phone" class="form-control" placeholder="Mobile Number" pattern="[0-9]{10}" maxlength="10" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <select name="property" class="form-select" required>
+                                <option value="">Select Property Type</option>
+                                <option>Residential Property</option>
+                                <option>Commercial Property</option>
+                                <option>Luxury Apartments</option>
+                                <option>Plots</option>
+                                <option>Investment Property</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <select name="budget" class="form-select" required>
+                                <option value="">Select Your Budget</option>
+                                <option>Below ₹1 Crore</option>
+                                <option>₹1 Crore - ₹2 Crore</option>
+                                <option>₹2 Crore - ₹5 Crore</option>
+                                <option>₹5 Crore - ₹10 Crore</option>
+                                <option>Above ₹10 Crore</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold w-100">
+                            Submit Enquiry
+                        </button>
+
+                    </form>
+
+                    <p class="small text-muted mt-3 mb-0 text-center">
+                        Your information will be used to respond to your enquiry.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="section about-section" id="about">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <img
+                src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
+                class="about-img"
+                alt="Premium residential property in Gurgaon">
+            </div>
+
+            <div class="col-lg-6 ps-lg-5">
+
+                <div class="section-label">About Our Consultancy</div>
+
+                <h2 class="section-title">
+                    Your Reliable Partner for Gurgaon Real Estate
+                </h2>
+
+                <p class="section-desc">
+                    Buying the right property requires more than just browsing
+                    listings. It involves understanding locations, comparing
+                    developments, evaluating pricing and choosing a property
+                    that matches your requirements.
+                </p>
+
+                <p class="section-desc">
+                    As a real estate consultant, we help property buyers explore
+                    residential and commercial opportunities across Gurgaon.
+                    From the first discussion to arranging site visits, our
+                    focus is on making your property search easier and more
+                    informed.
+                </p>
+
+                <div class="feature">
+                    <h4>Property Consultation</h4>
+                    <p>Guidance based on your requirements and budget.</p>
+                </div>
+
+                <div class="feature">
+                    <h4>Verified Project Information</h4>
+                    <p>Understand project details, pricing and available options.</p>
+                </div>
+
+                <div class="feature">
+                    <h4>Site Visit Assistance</h4>
+                    <p>Explore shortlisted properties before making a decision.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- PROPERTIES -->
+<section class="section" id="properties">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <div class="section-label">Explore Opportunities</div>
+
+            <h2 class="section-title">Featured Properties in Gurgaon</h2>
+
+            <p class="section-desc">
+                Explore selected residential and commercial property options
+                across some of Gurgaon's prominent locations.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Property 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="property-card">
+
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+                    class="property-img"
+                    alt="Luxury apartment in Gurgaon">
+
+                    <div class="property-content">
+
+                        <h3>Luxury Apartments</h3>
+
+                        <div class="property-location">
+                            <span>📍</span> Golf Course Extension Road
+                        </div>
+
+                        <p class="text-secondary small">
+                            Premium residences with modern architecture,
+                            lifestyle amenities and thoughtfully designed spaces.
+                        </p>
+
+                        <div class="property-price">Price on Request</div>
+
+                        <div class="property-info">
+                            Residential | 3 & 4 BHK Options
+                        </div>
+
+                        <a href="#contact" class="btn btn-gold w-100 mt-3">
+                            Enquire Now
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="property-card">
+
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85"
+                    class="property-img"
+                    alt="Modern residential property">
+
+                    <div class="property-content">
+
+                        <h3>Premium Residences</h3>
+
+                        <div class="property-location">
+                            <span>📍</span> Dwarka Expressway
+                        </div>
+
+                        <p class="text-secondary small">
+                            Discover premium homes in a well-connected
+                            location with access to major infrastructure.
+                        </p>
+
+                        <div class="property-price">Price on Request</div>
+
+                        <div class="property-info">
+                            Residential | Multiple Configurations
+                        </div>
+
+                        <a href="#contact" class="btn btn-gold w-100 mt-3">
+                            Enquire Now
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="property-card">
+
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85"
+                    class="property-img"
+                    alt="Commercial property in Gurgaon">
+
+                    <div class="property-content">
+
+                        <h3>Commercial Spaces</h3>
+
+                        <div class="property-location">
+                            <span>📍</span> Gurgaon Business Districts
+                        </div>
+
+                        <p class="text-secondary small">
+                            Explore commercial spaces for businesses,
+                            retail opportunities and investment requirements.
+                        </p>
+
+                        <div class="property-price">Price on Request</div>
+
+                        <div class="property-info">
+                            Commercial | Multiple Options
+                        </div>
+
+                        <a href="#contact" class="btn btn-gold w-100 mt-3">
+                            Enquire Now
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LOCATIONS -->
+<section class="section about-section" id="locations">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <div class="section-label">Explore Gurgaon</div>
+
+            <h2 class="section-title">Popular Property Locations in Gurgaon</h2>
+
+            <p class="section-desc">
+                Explore different residential and commercial locations
+                according to your preferences and investment objectives.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="location-card">
+                    <h3>Golf Course Extension Road</h3>
+                    <p>
+                        Known for premium residential developments,
+                        established social infrastructure and connectivity
+                        to important business districts.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="location-card">
+                    <h3>Dwarka Expressway</h3>
+                    <p>
+                        An important real estate corridor connecting Gurgaon
+                        with Delhi and offering a range of residential
+                        and commercial developments.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="location-card">
+                    <h3>New Gurgaon</h3>
+                    <p>
+                        An expanding real estate market with residential
+                        communities and access to major road networks.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="location-card">
+                    <h3>Golf Course Road</h3>
+                    <p>
+                        A prominent premium real estate destination
+                        with luxury residences and established
+                        commercial infrastructure.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="location-card">
+                    <h3>Southern Peripheral Road</h3>
+                    <p>
+                        A growing real estate corridor with access to
+                        residential developments, commercial destinations
+                        and key Gurgaon sectors.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="location-card">
+                    <h3>Manesar</h3>
+                    <p>
+                        An industrial and emerging residential destination
+                        with connectivity to NH-48 and important
+                        employment centres.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <div class="section-label">Our Approach</div>
+
+            <h2 class="section-title">Why Choose Our Property Consultancy?</h2>
+
+            <p class="section-desc">
+                A transparent and requirement-focused approach to
+                exploring real estate opportunities in Gurgaon.
+            </p>
+
+        </div>
+
+        <div class="row g-4 text-center">
+
+            <div class="col-md-4">
+                <div class="p-4 border h-100">
+                    <h3 class="mb-3">01</h3>
+                    <h4 class="fw-bold fs-5">Personalised Assistance</h4>
+                    <p class="text-secondary small">
+                        Property suggestions based on your budget,
+                        preferred location and requirements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 border h-100">
+                    <h3 class="mb-3">02</h3>
+                    <h4 class="fw-bold fs-5">Clear Information</h4>
+                    <p class="text-secondary small">
+                        Understand available configurations, project
+                        details, pricing and payment plans.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 border h-100">
+                    <h3 class="mb-3">03</h3>
+                    <h4 class="fw-bold fs-5">End-to-End Support</h4>
+                    <p class="text-secondary small">
+                        Assistance with property shortlisting,
+                        enquiries and site visit coordination.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="section cta-section">
+
+    <div class="container">
+
+        <div class="section-label">Start Your Property Search</div>
+
+        <h2 class="my-3">Looking for the Right Property in Gurgaon?</h2>
+
+        <p class="text-white-50 mb-4">
+            Connect with our real estate team to explore available
+            properties and discuss your requirements.
+        </p>
+
+        <a href="#contact" class="btn btn-gold">
+            Talk to a Property Consultant
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <div class="section-label">Client Experiences</div>
+
+            <h2 class="section-title">What Our Clients Say</h2>
+
+            <p class="section-desc">
+                Client feedback about their property consultation experience.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <p>
+                        "The consultation was helpful. I received clear
+                        information about different residential options
+                        in Gurgaon and was able to shortlist properties
+                        according to my budget."
+                    </p>
+                    <h4>Property Buyer</h4>
+                    <small class="text-secondary">Gurgaon</small>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <p>
+                        "The team helped me understand the location,
+                        project details and pricing before arranging
+                        a property visit. The overall experience was smooth."
+                    </p>
+                    <h4>Residential Client</h4>
+                    <small class="text-secondary">Gurgaon</small>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <p>
+                        "I was exploring commercial property options.
+                        The consultation helped me compare different
+                        locations and understand the available choices."
+                    </p>
+                    <h4>Property Enquirer</h4>
+                    <small class="text-secondary">Gurgaon</small>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+<section class="section faq-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <div class="section-label">Frequently Asked Questions</div>
+
+            <h2 class="section-title">Property FAQs</h2>
+
+        </div>
+
+        <div class="accordion" id="faqAccordion">
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                        How can I find the best property in Gurgaon?
+                    </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Start by identifying your budget, preferred location,
+                        property type and requirements. A real estate
+                        consultant can help you shortlist suitable options
+                        and understand their project details.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                        Which are the best locations to buy property in Gurgaon?
+                    </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Golf Course Extension Road, Dwarka Expressway,
+                        New Gurgaon, Golf Course Road and Southern Peripheral
+                        Road are among the popular real estate locations.
+                        The right choice depends on your needs and budget.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                        Can I get assistance with property site visits?
+                    </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Yes. You can share your property requirements
+                        and request assistance in coordinating site visits
+                        for shortlisted developments.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                        Do you provide residential and commercial property options?
+                    </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Yes. You can enquire about residential apartments,
+                        luxury residences, commercial spaces and other
+                        available property opportunities in Gurgaon.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                        How do I check property prices in Gurgaon?
+                    </button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Property prices depend on the developer, project,
+                        location, configuration, floor and available inventory.
+                        Contact our team for the latest available pricing.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <div class="section-label">Get In Touch</div>
+
+                <h2 class="section-title">Let's Find Your Next Property</h2>
+
+                <p class="section-desc">
+                    Whether you are looking for a luxury apartment,
+                    residential property or commercial space, share
+                    your requirements with us.
+                </p>
+
+                <p><strong>Location:</strong> Gurgaon, Haryana, India</p>
+
+                <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+
+                <p><strong>Email:</strong> info@yourdomain.com</p>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="hero-form">
+
+                    <h3>Request a Callback</h3>
+
+                    <p class="text-secondary small">
+                        Our team will get in touch with you.
+                    </p>
+
+                    <form class="lead-form">
+
+                        <div class="mb-3">
+                            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="tel" name="phone" class="form-control" placeholder="Mobile Number" pattern="[0-9]{10}" maxlength="10" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email" name="email" class="form-control" placeholder="Email Address">
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea name="message" class="form-control" rows="4" placeholder="Tell us about your property requirements"></textarea>
+                        </div>
+
+                        <button class="btn btn-gold w-100" type="submit">
+                            Send Enquiry
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+
+                <h4>GURGAON PROPERTY</h4>
+
+                <p class="small">
+                    Your real estate consultation partner for exploring
+                    residential and commercial property opportunities
+                    in Gurgaon, Haryana.
+                </p>
+
+            </div>
+
+            <div class="col-lg-2">
+
+                <h4>Quick Links</h4>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#properties">Properties</a>
+                <a href="#locations">Locations</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h4>Property Locations</h4>
+
+                <a href="#locations">Dwarka Expressway</a>
+                <a href="#locations">Golf Course Road</a>
+                <a href="#locations">New Gurgaon</a>
+                <a href="#locations">Golf Course Extension Road</a>
+                <a href="#locations">Manesar</a>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h4>Contact Information</h4>
+
+                <p class="small">Gurgaon, Haryana, India</p>
+                <p class="small">Phone: +91 XXXXX XXXXX</p>
+                <p class="small">Email: info@yourdomain.com</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom text-center">
+            © <span id="year"></span> Gurgaon Property. All Rights Reserved.
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/91XXXXXXXXXX"
+   class="whatsapp"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat on WhatsApp">
+    ☎
+</a>
+
+
+<!-- JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+    // Dynamic Copyright Year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+
+    // Lead Form - WhatsApp Integration
+    document.querySelectorAll(".lead-form").forEach(function(form) {
+
+        form.addEventListener("submit", function(e) {
+
+            e.preventDefault();
+
+            const data = new FormData(form);
+
+            const name = data.get("name");
+            const phone = data.get("phone");
+            const email = data.get("email") || "Not provided";
+            const property = data.get("property") || "Not specified";
+            const budget = data.get("budget") || "Not specified";
+            const message = data.get("message") || "Not provided";
+
+            const whatsappNumber = "91XXXXXXXXXX";
+
+            const text =
+                "New Property Enquiry%0A%0A" +
+                "Name: " + encodeURIComponent(name) + "%0A" +
+                "Phone: " + encodeURIComponent(phone) + "%0A" +
+                "Email: " + encodeURIComponent(email) + "%0A" +
+                "Property Type: " + encodeURIComponent(property) + "%0A" +
+                "Budget: " + encodeURIComponent(budget) + "%0A" +
+                "Requirements: " + encodeURIComponent(message);
+
+            window.open(
+                "https://wa.me/" + whatsappNumber + "?text=" + text,
+                "_blank"
+            );
+
+        });
+
+    });
+
+</script>
+
+</body>
+</html>
+
+
+
+
+bestpropertyingurgaon
